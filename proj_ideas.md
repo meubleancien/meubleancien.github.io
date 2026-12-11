@@ -37,3 +37,6 @@ Study of overfitting in LLMs: given [training data size](https://geohot.github.i
 * Social: In term of incentive, how to ensure people send true data and not random/malicious info in order to bias the model ?
 
 **Art**: Pretty [ASCII](https://ascii.rest/)
+
+
+Make any process explanation a linear serie of steps, for easier understanding. Could be an LLM tool or whatever, that could convert a branchy and non-sequential process into a DAG type, which I think are easier to grasp at first.
