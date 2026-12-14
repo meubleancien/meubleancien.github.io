@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }}</title>
+  <style>
+    body {
+      font: 16px/1.5 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #111; background: #fdfdfd;
+      max-width: 740px; margin: 0 auto; padding: 0 20px;
+    }
+    header {
+      border-top: 5px solid #424242; border-bottom: 1px solid #e8e8e8;
+      padding: 14px 0; margin-bottom: 30px;
+      display: flex; justify-content: space-between;
+    }
+    header a { color: #424242; text-decoration: none; }
+    .site-title { font-size: 26px; font-weight: 300; }
+    a { color: #2a7ae2; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    small { color: #828282; }
+    h1, h2, h3 { font-weight: 400; }
+    pre, code { background: #eef; border: 1px solid #e8e8e8; border-radius: 3px; font-size: 14px; }
+    pre { padding: 8px 12px; overflow-x: auto; }
+    img { max-width: 100%; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="site-title" href="{{ '/blog/' | relative_url }}">blog</a>
+    <a href="{{ '/' | relative_url }}">home</a>
+  </header>
+  <main>
+    {{ content }}
+  </main>
+</body>
+</html>
