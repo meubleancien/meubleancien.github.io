@@ -9,7 +9,7 @@
   
 #### Find here some topics I am interested in, as I think they can have an impact on many problems we face nowadays or because they are just fun to investigate. This also serves as a references and ideas reminder for me. 
                                                                                                                                                                       
-🔧🔧🔧🔧🔧🔧 🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🍓🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧
+🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🍓🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧🔧
 
 ## Blog
 
